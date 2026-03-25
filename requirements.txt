@@ -1,0 +1,7 @@
+# Python 3.9+ recommended. Pin versions for reproducibility; loosen as needed.
+numpy>=1.24,<3
+pandas>=2.0,<3
+matplotlib>=3.7,<4
+scipy>=1.10,<2
+jupyter>=1.0
+ipykernel>=6.0
